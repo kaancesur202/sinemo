@@ -1,4 +1,4 @@
-const apiKey = '8dd59dcb18a518acb0838d3ad4ce17a9'
+const apiKey = ''
 const searchBtn = document.getElementById('searchBtn');
 const searchInput = document.getElementById('movieInput');
 const searchSection = document.getElementById('searchSection');
